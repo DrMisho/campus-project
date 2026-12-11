@@ -21,7 +21,7 @@ return new class extends Migration
             $table->timestamp('answered_at')->nullable();
             $table->timestamps();
 
-            $table->unique(['assessment_session_id', 'step_number']);
+            $table->unique(['assessment_session_id', 'step_number'], 'assess_q_session_step_unique');
         });
     }
 

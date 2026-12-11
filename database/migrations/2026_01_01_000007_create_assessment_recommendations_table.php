@@ -19,8 +19,8 @@ return new class extends Migration
             $table->text('ai_match_explanation');
             $table->timestamps();
 
-            $table->unique(['assessment_session_id', 'college_id']);
-            $table->index(['assessment_session_id', 'rank_position']);
+            $table->unique(['assessment_session_id', 'college_id'], 'assess_rec_session_college_unique');
+            $table->index(['assessment_session_id', 'rank_position'], 'assess_rec_session_rank_idx');
         });
     }
 
