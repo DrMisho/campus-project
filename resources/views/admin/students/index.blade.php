@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Students Management — EduVerity Admin')
+@section('title', 'Students Management — CQuest Admin')
 @section('page_title', 'Registered Students')
 
 @section('content')

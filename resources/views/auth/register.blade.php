@@ -1,6 +1,6 @@
 @extends('layouts.public')
 
-@section('title', 'Create Student Account — EduVerity')
+@section('title', 'Create Student Account — CQuest')
 
 @section('content')
 <section class="py-16 px-4 sm:px-6 lg:px-8">

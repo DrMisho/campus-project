@@ -1,4 +1,4 @@
-<?php $__env->startSection('title', 'Import from AICTE API — EduVerity Admin'); ?>
+<?php $__env->startSection('title', 'Import from AICTE API — CQuest Admin'); ?>
 <?php $__env->startSection('page_title', 'Import from External Indian Colleges API (AICTE)'); ?>
 
 <?php $__env->startSection('header_actions'); ?>

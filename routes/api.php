@@ -6,14 +6,14 @@ use Illuminate\Support\Facades\Route;
 
 /*
 |--------------------------------------------------------------------------
-| EduVerity Sanctum API Routes (v1)
+| CQuest Sanctum API Routes (v1)
 |--------------------------------------------------------------------------
 | Note: AI Assessment API endpoints will be wired in the final AI step.
 */
 Route::prefix('v1')->name('api.v1.')->group(function (): void {
     Route::get('/health', fn () => response()->json([
         'success' => true,
-        'message' => 'EduVerity API v1 is healthy.',
+        'message' => 'CQuest API v1 is healthy.',
         'data' => [
             'app' => config('app.name'),
             'version' => '1.0.0',

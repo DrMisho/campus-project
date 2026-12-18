@@ -1,12 +1,12 @@
 @extends('layouts.public')
 
-@section('title', 'Log In — EduVerity')
+@section('title', 'Log In — CQuest')
 
 @section('content')
 <section class="py-16 px-4 sm:px-6 lg:px-8">
     <div class="max-w-md mx-auto bg-white border border-slate-200 rounded-xl p-8">
         <div class="mb-6">
-            <h1 class="text-2xl font-display font-bold text-navy-900">Sign in to EduVerity</h1>
+            <h1 class="text-2xl font-display font-bold text-navy-900">Sign in to CQuest</h1>
             <p class="mt-1.5 text-sm text-slate-600">Access your student profile, college matches, or admin directory.</p>
         </div>
 
@@ -59,7 +59,7 @@
         </form>
 
         <div class="mt-6 pt-6 border-t border-slate-200 text-center text-sm text-slate-600">
-            New to EduVerity?
+            New to CQuest?
             <a href="{{ route('register') }}" class="font-semibold text-verity-600 hover:text-verity-700">Create a free student account</a>
         </div>
 

@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>@yield('title', 'EduVerity — Unbiased Indian College Discovery')</title>
+    <title>@yield('title', 'CQuest — Unbiased Indian College Discovery')</title>
     <meta name="description" content="@yield('meta_description', 'Commission-free Indian college discovery with verified tuition transparency, adaptive guidance, and interactive campus GeoTag mapping.')">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -111,7 +111,7 @@
                 </div>
             </div>
             <div class="mt-10 pt-6 border-t border-navy-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-                <p>&copy; {{ date('Y') }} EduVerity. Built for Indian students with zero paid rankings.</p>
+                <p>&copy; {{ date('Y') }} CQuest. Built for Indian students with zero paid rankings.</p>
                 <p>OpenStreetMap GeoTagging &middot; AICTE Public Registry Ready</p>
             </div>
         </div>

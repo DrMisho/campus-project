@@ -2,9 +2,9 @@
 
 @php
     $iconClass = match ($size) {
-        'sm' => 'h-7 w-7',
-        'lg' => 'h-10 w-10',
-        default => 'h-8 w-8',
+        'sm' => 'h-8 w-8',
+        'lg' => 'h-11 w-11',
+        default => 'h-9 w-9',
     };
     $textClass = match ($size) {
         'sm' => 'text-lg',
@@ -14,23 +14,38 @@
 @endphp
 
 <span {{ $attributes->merge(['class' => 'inline-flex items-center gap-2.5 whitespace-nowrap shrink-0 select-none']) }}>
-    <svg class="{{ $iconClass }} shrink-0" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <path d="M18 2.5L5.5 7.4V17.1C5.5 25.2 10.9 31.8 18 33.8C25.1 31.8 30.5 25.2 30.5 17.1V7.4L18 2.5Z"
-              fill="{{ $dark ? '#1E3A5F' : '#0F294A' }}"
-              stroke="{{ $dark ? '#14B8A6' : '#0D9488' }}"
-              stroke-width="1.6"/>
-        <path d="M18 9.2L10 13.1L18 17L26 13.1L18 9.2Z" fill="#14B8A6"/>
-        <path d="M13.2 15.8V19.4C13.2 21 15.4 22.3 18 22.3C20.6 22.3 22.8 21 22.8 19.4V15.8"
-              stroke="#FFFFFF"
-              stroke-width="1.6"
-              stroke-linecap="round"/>
-        <path d="M14.3 25.2L16.9 27.7L22.2 22.4"
+    <svg class="{{ $iconClass }} shrink-0" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        {{-- Modern Rounded Squircle Emblem --}}
+        <rect x="2" y="2" width="36" height="36" rx="10"
+              fill="{{ $dark ? '#163254' : '#0F294A' }}"
+              stroke="{{ $dark ? '#2DD4BF' : '#0D9488' }}"
+              stroke-opacity="{{ $dark ? '0.45' : '0.25' }}"
+              stroke-width="1.5"/>
+
+        {{-- Crisp Academic Mortarboard Top --}}
+        <path d="M20 9.5L31 15L20 20.5L9 15L20 9.5Z"
+              fill="#FFFFFF"/>
+
+        {{-- Teal Tassel Cord & Bead (Right Side) --}}
+        <path d="M29 16.2V22.8"
               stroke="#14B8A6"
-              stroke-width="2.2"
+              stroke-width="2"
+              stroke-linecap="round"/>
+        <circle cx="29" cy="24.3" r="1.7" fill="#14B8A6"/>
+
+        {{-- Stylized Open Book / Scholar Ribbon Base --}}
+        <path d="M13 18.4V24.2C13 24.2 15.8 27.5 20 27.5C24.2 27.5 27 24.2 27 24.2V18.4L20 21.9L13 18.4Z"
+              fill="#14B8A6"/>
+
+        {{-- Subtle Center Book Spine Highlight --}}
+        <path d="M20 21.9V27.4"
+              stroke="{{ $dark ? '#163254' : '#0F294A' }}"
+              stroke-width="1.3"
               stroke-linecap="round"
-              stroke-linejoin="round"/>
+              stroke-opacity="0.45"/>
     </svg>
-    <span class="font-display font-bold tracking-tight {{ $textClass }}">
-        <span class="{{ $dark ? 'text-white' : 'text-navy-900' }}">Edu</span><span class="{{ $dark ? 'text-verity-500' : 'text-verity-600' }}">Verity</span>
+
+    <span class="font-display font-extrabold tracking-tight {{ $textClass }}">
+        <span class="{{ $dark ? 'text-verity-500' : 'text-verity-600' }}">C</span><span class="{{ $dark ? 'text-white' : 'text-navy-900' }}">Quest</span>
     </span>
 </span>

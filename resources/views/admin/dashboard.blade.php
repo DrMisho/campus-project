@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Admin Overview — EduVerity')
+@section('title', 'Admin Overview — CQuest')
 @section('page_title', 'Dashboard Overview')
 
 @section('header_actions')

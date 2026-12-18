@@ -1,4 +1,4 @@
-<?php $__env->startSection('title', 'Admin Overview — EduVerity'); ?>
+<?php $__env->startSection('title', 'Admin Overview — CQuest'); ?>
 <?php $__env->startSection('page_title', 'Dashboard Overview'); ?>
 
 <?php $__env->startSection('header_actions'); ?>

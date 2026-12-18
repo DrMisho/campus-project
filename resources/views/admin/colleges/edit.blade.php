@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Edit ' . $college->name . ' — EduVerity Admin')
+@section('title', 'Edit ' . $college->name . ' — CQuest Admin')
 @section('page_title', 'Edit College')
 
 @section('header_actions')

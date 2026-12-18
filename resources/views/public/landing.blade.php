@@ -1,6 +1,6 @@
 @extends('layouts.public')
 
-@section('title', 'EduVerity — Unbiased Indian College Discovery & GeoTag Guidance')
+@section('title', 'CQuest — Unbiased Indian College Discovery & GeoTag Guidance')
 
 @section('content')
 {{-- 1. Editorial Hero with Quick Student Finder & Live Campus Visual --}}
@@ -314,7 +314,7 @@
                         See where every campus actually sits before you apply
                     </h2>
                     <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
-                        Many listings advertise "Bengaluru" or "Delhi NCR" while sitting 55 km outside city transit. Every mapped EduVerity campus stores verified coordinates and computes exact km distance from your home pin.
+                        Many listings advertise "Bengaluru" or "Delhi NCR" while sitting 55 km outside city transit. Every mapped CQuest campus stores verified coordinates and computes exact km distance from your home pin.
                     </p>
 
                     <div class="mt-7">
@@ -364,7 +364,7 @@
                 Why students lose trust in traditional college portals
             </h2>
             <p class="mt-3 text-slate-600 leading-relaxed">
-                Most admission websites make money by auctioning student phone numbers and pushing paying private colleges to the top. EduVerity flips the incentive completely.
+                Most admission websites make money by auctioning student phone numbers and pushing paying private colleges to the top. CQuest flips the incentive completely.
             </p>
         </div>
 
@@ -395,7 +395,7 @@
 
             <div class="bg-navy-900 text-slate-100 border border-navy-800 rounded-xl p-6 sm:p-8">
                 <h3 class="text-lg font-display font-bold text-white pb-4 border-b border-navy-800">
-                    The EduVerity Standard
+                    The CQuest Standard
                 </h3>
                 <ul class="mt-5 space-y-4 text-sm text-slate-200">
                     <li class="flex items-start gap-3">
@@ -426,7 +426,7 @@
         <div class="max-w-2xl mb-12">
             <p class="text-xs font-semibold text-verity-700 mb-2">Clear 5-Step Process</p>
             <h2 class="text-2xl sm:text-3xl font-display font-bold text-navy-900 tracking-tight">
-                How EduVerity narrows 39,000+ colleges down to your real shortlist
+                How CQuest narrows 39,000+ colleges down to your real shortlist
             </h2>
         </div>
 

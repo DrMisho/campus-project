@@ -1,4 +1,4 @@
-<?php $__env->startSection('title', 'Students Management — EduVerity Admin'); ?>
+<?php $__env->startSection('title', 'Students Management — CQuest Admin'); ?>
 <?php $__env->startSection('page_title', 'Registered Students'); ?>
 
 <?php $__env->startSection('content'); ?>

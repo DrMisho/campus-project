@@ -1,6 +1,6 @@
 @extends('layouts.student')
 
-@section('title', 'Student Dashboard — EduVerity')
+@section('title', 'Student Dashboard — CQuest')
 @section('page_title', 'Welcome back, ' . $user->name)
 
 @section('content')

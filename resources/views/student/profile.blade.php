@@ -1,6 +1,6 @@
 @extends('layouts.student')
 
-@section('title', 'My Profile & GeoTag Preferences — EduVerity')
+@section('title', 'My Profile & GeoTag Preferences — CQuest')
 @section('page_title', 'My Academic, Budget & Location Profile')
 
 @section('content')

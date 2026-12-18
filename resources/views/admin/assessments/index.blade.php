@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'AI Assessments Analytics — EduVerity Admin')
+@section('title', 'AI Assessments Analytics — CQuest Admin')
 @section('page_title', 'AI Assessment Analytics')
 
 @section('content')

@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="<?php echo e(csrf_token()); ?>">
-    <title><?php echo $__env->yieldContent('title', 'EduVerity — Unbiased Indian College Discovery'); ?></title>
+    <title><?php echo $__env->yieldContent('title', 'CQuest — Unbiased Indian College Discovery'); ?></title>
     <meta name="description" content="<?php echo $__env->yieldContent('meta_description', 'Commission-free Indian college discovery with verified tuition transparency, adaptive guidance, and interactive campus GeoTag mapping.'); ?>">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -149,7 +149,7 @@
                 </div>
             </div>
             <div class="mt-10 pt-6 border-t border-navy-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-                <p>&copy; <?php echo e(date('Y')); ?> EduVerity. Built for Indian students with zero paid rankings.</p>
+                <p>&copy; <?php echo e(date('Y')); ?> CQuest. Built for Indian students with zero paid rankings.</p>
                 <p>OpenStreetMap GeoTagging &middot; AICTE Public Registry Ready</p>
             </div>
         </div>

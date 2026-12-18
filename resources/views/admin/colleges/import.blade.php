@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Import from AICTE API — EduVerity Admin')
+@section('title', 'Import from AICTE API — CQuest Admin')
 @section('page_title', 'Import from External Indian Colleges API (AICTE)')
 
 @section('header_actions')

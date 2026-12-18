@@ -1,4 +1,4 @@
-<?php $__env->startSection('title', 'Add New College — EduVerity Admin'); ?>
+<?php $__env->startSection('title', 'Add New College — CQuest Admin'); ?>
 <?php $__env->startSection('page_title', 'Add New College'); ?>
 
 <?php $__env->startSection('header_actions'); ?>

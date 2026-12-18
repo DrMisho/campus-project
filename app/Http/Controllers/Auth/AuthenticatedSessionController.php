@@ -37,7 +37,7 @@ class AuthenticatedSessionController extends Controller
             $request->session()->regenerateToken();
 
             throw ValidationException::withMessages([
-                'email' => __('Your account has been deactivated. Please contact EduVerity support.'),
+                'email' => __('Your account has been deactivated. Please contact CQuest support.'),
             ]);
         }
 

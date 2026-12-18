@@ -1,4 +1,4 @@
-<?php $__env->startSection('title', 'Student Dashboard — EduVerity'); ?>
+<?php $__env->startSection('title', 'Student Dashboard — CQuest'); ?>
 <?php $__env->startSection('page_title', 'Welcome back, ' . $user->name); ?>
 
 <?php $__env->startSection('content'); ?>

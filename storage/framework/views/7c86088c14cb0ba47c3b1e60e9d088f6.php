@@ -1,4 +1,4 @@
-<?php $__env->startSection('title', 'Create Student Account — EduVerity'); ?>
+<?php $__env->startSection('title', 'Create Student Account — CQuest'); ?>
 
 <?php $__env->startSection('content'); ?>
 <section class="py-16 px-4 sm:px-6 lg:px-8">

@@ -1,4 +1,4 @@
-<?php $__env->startSection('title', 'AI Assessments Analytics — EduVerity Admin'); ?>
+<?php $__env->startSection('title', 'AI Assessments Analytics — CQuest Admin'); ?>
 <?php $__env->startSection('page_title', 'AI Assessment Analytics'); ?>
 
 <?php $__env->startSection('content'); ?>

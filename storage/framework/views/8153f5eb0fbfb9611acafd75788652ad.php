@@ -1,4 +1,4 @@
-<?php $__env->startSection('title', 'My Profile & GeoTag Preferences — EduVerity'); ?>
+<?php $__env->startSection('title', 'My Profile & GeoTag Preferences — CQuest'); ?>
 <?php $__env->startSection('page_title', 'My Academic, Budget & Location Profile'); ?>
 
 <?php $__env->startSection('content'); ?>

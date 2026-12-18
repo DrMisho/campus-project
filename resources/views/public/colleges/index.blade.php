@@ -1,6 +1,6 @@
 @extends('layouts.public')
 
-@section('title', 'Explore Indian Colleges & GeoTag Map — EduVerity')
+@section('title', 'Explore Indian Colleges & GeoTag Map — CQuest')
 
 @section('content')
 <div

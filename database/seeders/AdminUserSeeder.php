@@ -13,7 +13,7 @@ class AdminUserSeeder extends Seeder
         $admin = User::updateOrCreate(
             ['email' => 'admin@eduverity.in'],
             [
-                'name' => 'EduVerity Admin',
+                'name' => 'CQuest Admin',
                 'phone' => '+91 9800000001',
                 'password' => Hash::make('Password@123'),
                 'is_active' => true,

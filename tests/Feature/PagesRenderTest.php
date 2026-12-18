@@ -23,11 +23,11 @@ class PagesRenderTest extends TestCase
     {
         $college = College::firstOrFail();
 
-        $this->get('/')->assertOk()->assertSee('EduVerity');
+        $this->get('/')->assertOk()->assertSee('CQuest');
         $this->get('/colleges')->assertOk()->assertSee($college->name);
         $this->get('/colleges?state=Karnataka')->assertOk()->assertSee('Karnataka');
         $this->get('/colleges/' . $college->slug)->assertOk()->assertSee($college->name);
-        $this->get('/login')->assertOk()->assertSee('Sign in to EduVerity');
+        $this->get('/login')->assertOk()->assertSee('Sign in to CQuest');
         $this->get('/register')->assertOk()->assertSee('Create your student account');
     }
 

@@ -1,4 +1,4 @@
-<?php $__env->startSection('title', 'Colleges Directory — EduVerity Admin'); ?>
+<?php $__env->startSection('title', 'Colleges Directory — CQuest Admin'); ?>
 <?php $__env->startSection('page_title', 'Colleges Directory'); ?>
 
 <?php $__env->startSection('header_actions'); ?>

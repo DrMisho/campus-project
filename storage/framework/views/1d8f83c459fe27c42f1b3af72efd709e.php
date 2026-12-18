@@ -1,4 +1,4 @@
-<?php $__env->startSection('title', 'Explore Indian Colleges & GeoTag Map — EduVerity'); ?>
+<?php $__env->startSection('title', 'Explore Indian Colleges & GeoTag Map — CQuest'); ?>
 
 <?php $__env->startSection('content'); ?>
 <div
